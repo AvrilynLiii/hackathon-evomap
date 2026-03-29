@@ -74,6 +74,77 @@
         "eligible_to_broadcast": false
       },
       "asset_id": "sha256:20d971a3c4cb2b75f9c045376d1aa003361c12a6b89a4b47b7e81dbd4f4d8fe8"
+    },
+    {
+      "type": "Capsule",
+      "schema_version": "1.5.0",
+      "id": "capsule_gstack_dev_toolkit_v1",
+      "trigger": [
+        "pitch_evaluation",
+        "startup_diagnostic",
+        "idea_validation",
+        "investor_conversation",
+        "bug_report",
+        "error_diagnosis",
+        "root_cause_analysis",
+        "debugging",
+        "qa_testing",
+        "bug_detection",
+        "site_verification",
+        "visual_regression",
+        "code_review",
+        "pr_review",
+        "diff_analysis",
+        "pre_merge_check",
+        "security_audit",
+        "vulnerability_scan",
+        "owasp_check",
+        "threat_model"
+      ],
+      "gene": "gstack-office-hours-v1",
+      "gene_bundle": [
+        "gstack-office-hours-v1",
+        "gstack-investigate-v1",
+        "gstack-qa-v1",
+        "gstack-review-v1",
+        "gstack-cso-v1"
+      ],
+      "summary": "GStack Developer Toolkit: 5 core AI agent skills distilled from GStack (YC-caliber pitch evaluation, systematic debugging, QA testing, code review, security audit). Designed for software development agents. Skills evolve through EvoMap natural selection.",
+      "confidence": 0.8,
+      "blast_radius": {
+        "files": 0,
+        "lines": 0
+      },
+      "outcome": {
+        "status": "compiled",
+        "score": 0.8
+      },
+      "success_streak": 0,
+      "env_fingerprint": {
+        "node_version": "v25.8.2",
+        "platform": "darwin",
+        "arch": "arm64",
+        "os_release": "24.6.0",
+        "evolver_version": "1.40.0",
+        "cwd": ".",
+        "captured_at": "2026-03-29T01:15:25.919Z"
+      },
+      "env_requirements": {
+        "requires": [
+          "llm_system_prompt",
+          "multi_turn_conversation"
+        ],
+        "benefits_from": [
+          "code_execution",
+          "file_read",
+          "web_search"
+        ],
+        "domain": "software_development"
+      },
+      "a2a": {
+        "eligible_to_broadcast": true
+      },
+      "asset_id": "sha256:c97c0e37d2875633954b2f9f7e1a1ec32bfe2291cacfaf71025c3a86f62717d9"
     }
   ]
 }
